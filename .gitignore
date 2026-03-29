@@ -1,0 +1,28 @@
+# Environment files (secrets)
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Database files (optional - can be tracked if needed)
+# *.db
+# *.db-shm
+# *.db-wal
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

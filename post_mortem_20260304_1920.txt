@@ -1,0 +1,133 @@
+==================================================
+POST MORTEM ANALYSIS
+2026-03-04 19:20
+==================================================
+
+OVERVIEW
+------------------------------
+High score failures (score 60+, roi <-25%): 35
+High score winners  (score 60+, roi >+20%): 18
+Failure rate in score 60+ zone: 66.0%
+
+FAILURE PATTERNS
+------------------------------
+Avg score of failures: 82.2
+Avg ROI of failures:   -69.9%
+
+MC breakdown:
+  Under $100k: 23
+  $100k-$500k: 11
+  Over $500k:  1
+
+Score breakdown:
+  Score 60-70: 6
+  Score 70-80: 6
+  Score 80+:   23
+
+Type breakdown:
+  graduation: 27
+  momentum: 8
+
+WINNER PATTERNS
+------------------------------
+Avg score of winners: 78.1
+Avg ROI of winners:   88.3%
+
+MC breakdown:
+  Under $100k: 11
+  $100k-$500k: 6
+  Over $500k:  1
+
+Score breakdown:
+  Score 60-70: 6
+  Score 70-80: 4
+  Score 80+:   8
+
+Type breakdown:
+  momentum: 6
+  graduation: 12
+
+KEY INSIGHTS
+------------------------------
+→ SCORE WARNING: Score 80+ produces 66.0% of failures vs 44.0% of winners - penalize high scores
+→ TIME PATTERN: Most failures occur at hour 19:00 UTC
+→ TIME PATTERN: Most wins occur at hour 2:00 UTC
+
+FILTER RECOMMENDATIONS
+------------------------------
+✓ FILTER: Hard cap momentum score at 79 - 23 tokens scored 80+ and dumped
+✓ FILTER: $100k-$500k MC range failing more than winning (11 fails vs 6 wins) - raise threshold for this range
+✓ FILTER: Graduations failing at 2x+ rate (27 fails vs 12 wins) - raise graduation threshold
+✓ MOMENTUM WARNING: Failing more than winning (8 vs 6) - review momentum signals
+✓ SNIPER CONFIRMED: Under $100k MC has 11 wins averaging +120.5% - keep $100k cap
+
+LIVE SPOT CHECK (Top 10 Failures)
+------------------------------
+IranPunch | score 96 | roi -98.5873015873016% | liq $3318 | buys 0% | DEAD
+PEACEPENGU | score 80 | roi -98.26273458445041% | liq $3704 | buys 0% | DEAD
+ALONPIGI | score 65 | roi -98.21596724667349% | liq $3195 | buys 0% | DEAD
+UPC | score 80 | roi -98.13980582524272% | liq $3273 | buys 0% | DEAD
+JELLYBEAN | score 96 | roi -97.88003581020591% | liq $3915 | buys 0% | DEAD
+ACTP | score 80 | roi -97.80626450116009% | liq $3347 | buys 0% | DEAD
+PEACEPIPPI | score 80 | roi -97.02165795369679% | liq $3585 | buys 0% | DEAD
+Jellybu | score 88 | roi -96.28187216206776% | liq $3912 | buys 0% | DEAD
+POKELATOR | score 91 | roi -95.17499617912273% | liq $3605 | buys 0% | DEAD
+
+ALL HIGH SCORE FAILURES
+------------------------------
+IranPunch | score 96 | graduation | MC $113,431 | ROI -98.5873015873016% | 2026-02-28T04:08
+PEACEPENGU | score 80 | graduation | MC $111,983 | ROI -98.26273458445041% | 2026-02-28T20:28
+ALONPIGI | score 65 | graduation | MC $97,710 | ROI -98.21596724667349% | 2026-02-28T20:13
+UPC | score 80 | graduation | MC $103,019 | ROI -98.13980582524272% | 2026-02-28T19:46
+p2p | score 96 | graduation | MC $89,209 | ROI -97.99103139013454% | 2026-02-28T04:11
+JELLYBEAN | score 96 | graduation | MC $111,711 | ROI -97.88003581020591% | 2026-02-27T19:49
+ACTP | score 80 | graduation | MC $86,201 | ROI -97.80626450116009% | 2026-02-28T18:46
+PEACEPIPPI | score 80 | graduation | MC $66,959 | ROI -97.02165795369679% | 2026-02-28T18:29
+Jellybu | score 88 | graduation | MC $57,269 | ROI -96.28187216206776% | 2026-02-28T00:39
+POKELATOR | score 91 | graduation | MC $65,431 | ROI -95.17499617912273% | 2026-02-27T20:55
+KIKE | score 76 | graduation | MC $39,423 | ROI -93.56418061897514% | 2026-02-28T01:31
+MEMES | score 84 | graduation | MC $52,053 | ROI -92.35926993275696% | 2026-02-28T01:05
+KIRA | score 65 | graduation | MC $57,466 | ROI -91.78036895231465% | 2026-03-04T05:45
+GWB | score 91 | graduation | MC $59,429 | ROI -90.2255132951868% | 2026-02-28T04:08
+Musk Buck | score 77 | graduation | MC $60,914 | ROI -89.70284025611559% | 2026-02-28T19:34
+PP | score 100 | graduation | MC $1,063,379 | ROI -86.32173095014112% | 2026-03-02T06:09
+OCTOPUSS | score 91 | graduation | MC $51,927 | ROI -85.55277349768875% | 2026-02-27T23:49
+WUI | score 80 | graduation | MC $51,247 | ROI -76.44418423106949% | 2026-02-28T18:43
+ZUZE | score 74 | momentum | MC $55,273 | ROI -65.65741050518568% | 2026-03-01T08:58
+OIL | score 76 | graduation | MC $41,448 | ROI -65.63706563706563% | 2026-02-28T00:33
+Hippobean | score 96 | graduation | MC $119,028 | ROI -65.0% | 2026-02-28T00:00
+If-Chan | score 60 | graduation | MC $45,222 | ROI -64.04245908889872% | 2026-02-28T18:25
+OIL | score 64 | momentum | MC $136,554 | ROI -59.89130434782609% | 2026-03-02T10:44
+LEOPOLD | score 100 | graduation | MC $81,211 | ROI -49.8460780692033% | 2026-03-04T06:43
+PP | score 81 | graduation | MC $50,830 | ROI -44.14715719063545% | 2026-03-02T07:17
+HAMMY | score 76 | momentum | MC $232,887 | ROI -43.94329896907217% | 2026-03-01T15:43
+BET | score 84 | graduation | MC $154,683 | ROI -41.160324391765435% | 2026-03-01T04:29
+dippin | score 87 | momentum | MC $44,472 | ROI -35.51359856147449% | 2026-03-04T15:40
+Falcon | score 69 | momentum | MC $72,198 | ROI -35.25419033107078% | 2026-03-01T22:41
+OilMoney | score 71 | graduation | MC $89,264 | ROI -33.374411830607215% | 2026-03-03T18:49
+Fuggler | score 100 | graduation | MC $117,328 | ROI -32.728047740835464% | 2026-02-27T19:46
+OATMEAL | score 88 | momentum | MC $131,212 | ROI -32.51524390243902% | 2026-02-27T21:00
+Pinch | score 84 | momentum | MC $220,259 | ROI -32.107175295186195% | 2026-02-27T19:51
+WORTHLESS | score 87 | graduation | MC $98,388 | ROI -31.906891644643228% | 2026-03-01T00:09
+SHANNON | score 63 | momentum | MC $74,761 | ROI -31.072766185125726% | 2026-03-03T17:49
+
+ALL HIGH SCORE WINNERS
+------------------------------
+PEACE | score 65 | momentum | MC $35,511 | ROI +478.0151813325836% | 2026-02-28T00:43
+Dove | score 68 | graduation | MC $39,467 | ROI +240.59807399898628% | 2026-02-28T18:57
+FuckIsrael | score 91 | graduation | MC $66,603 | ROI +175.07507507507506% | 2026-02-28T01:04
+OEF | score 91 | graduation | MC $52,769 | ROI +120.2426080363912% | 2026-02-28T02:55
+Survivor | score 60 | momentum | MC $30,012 | ROI +96.43452182605799% | 2026-03-01T15:08
+TRUMP | score 66 | graduation | MC $1,668,939 | ROI +73.92086330935251% | 2026-03-01T07:06
+Conviction | score 89 | graduation | MC $55,959 | ROI +51.152815013404826% | 2026-03-03T07:26
+PIP  | score 75 | graduation | MC $101,492 | ROI +49.408284023668635% | 2026-03-03T05:04
+UVI | score 76 | momentum | MC $278,253 | ROI +45.25862068965518% | 2026-02-28T00:32
+WAR | score 88 | graduation | MC $55,867 | ROI +42.875044754744% | 2026-02-28T03:53
+Hippobean | score 91 | graduation | MC $69,892 | ROI +36.12820145943626% | 2026-02-27T23:25
+RIZZBREAK | score 74 | momentum | MC $37,094 | ROI +30.978700458344566% | 2026-03-01T21:57
+Moosh-Ali | score 77 | graduation | MC $51,367 | ROI +27.725856697819296% | 2026-02-28T22:32
+SFM | score 84 | graduation | MC $128,872 | ROI +26.863354037267083% | 2026-03-03T02:28
+Pigeon | score 83 | graduation | MC $47,020 | ROI +26.10082961072113% | 2026-02-27T19:45
+Muppin | score 67 | momentum | MC $355,431 | ROI +24.423185143500277% | 2026-03-03T04:49
+XAU | score 63 | momentum | MC $156,096 | ROI +23.393939393939387% | 2026-02-28T02:58
+Faith | score 97 | graduation | MC $116,234 | ROI +21.256454388984512% | 2026-03-01T04:29

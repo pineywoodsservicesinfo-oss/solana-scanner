@@ -1,0 +1,131 @@
+========================================
+BACKTEST RESULTS
+========================================
+Records analyzed: 324
+
+--- Graduation Only ---
+Alerts: 42 | Filtered: 282
+Win rate 1hr: 31.0% (13W 26L)
+Avg ROI 1hr: -20.9%
+💰 Partial Exit PnL: $-33.76 | avg $-0.8/trade (raw would be $-26.29)
+Best: +240.6% | Worst: -98.2%
+Win rate 4hr: 19.0% | Avg: -18.5%
+graduation: 42 calls | avg -20.9% | win rate 31.0%
+
+--- Conservative v2 ---
+Alerts: 49 | Filtered: 275
+Win rate 1hr: 24.5% (12W 14L)
+Avg ROI 1hr: 22.5%
+💰 Partial Exit PnL: $14.42 | avg $0.29/trade (raw would be $33.01)
+Best: +478.0% | Worst: -65.7%
+Win rate 4hr: 6.1% | Avg: -16.7%
+momentum: 49 calls | avg 22.5% | win rate 24.5%
+
+--- Grad Wide MC ---
+Alerts: 50 | Filtered: 274
+Win rate 1hr: 24.0% (12W 27L)
+Avg ROI 1hr: -20.8%
+💰 Partial Exit PnL: $-33.37 | avg $-0.67/trade (raw would be $-31.22)
+Best: +175.1% | Worst: -98.6%
+Win rate 4hr: 14.3% | Avg: -23.6%
+graduation: 50 calls | avg -20.8% | win rate 24.0%
+
+--- Mid Score Wide ---
+Alerts: 200 | Filtered: 124
+Win rate 1hr: 23.0% (46W 71L)
+Avg ROI 1hr: -2.7%
+💰 Partial Exit PnL: $-43.61 | avg $-0.22/trade (raw would be $-15.9)
+Best: +478.0% | Worst: -98.6%
+Win rate 4hr: 10.5% | Avg: -13.5%
+graduation: 61 calls | avg -21.7% | win rate 29.5%
+momentum: 139 calls | avg 5.7% | win rate 20.1%
+
+--- Sniper Launch ---
+Alerts: 79 | Filtered: 245
+Win rate 1hr: 22.8% (18W 20L)
+Avg ROI 1hr: 13.6%
+💰 Partial Exit PnL: $13.28 | avg $0.17/trade (raw would be $32.14)
+Best: +478.0% | Worst: -95.3%
+Win rate 4hr: 6.3% | Avg: -14.7%
+momentum: 79 calls | avg 13.6% | win rate 22.8%
+
+--- Score Zone 41-79 ---
+Alerts: 202 | Filtered: 122
+Win rate 1hr: 22.8% (46W 71L)
+Avg ROI 1hr: -2.6%
+💰 Partial Exit PnL: $-43.38 | avg $-0.21/trade (raw would be $-15.68)
+Best: +478.0% | Worst: -98.6%
+Win rate 4hr: 10.4% | Avg: -13.3%
+graduation: 63 calls | avg -20.9% | win rate 28.6%
+momentum: 139 calls | avg 5.7% | win rate 20.1%
+
+--- Grad Sweet Spot ---
+Alerts: 49 | Filtered: 275
+Win rate 1hr: 22.4% (11W 27L)
+Avg ROI 1hr: -22.9%
+💰 Partial Exit PnL: $-35.85 | avg $-0.73/trade (raw would be $-33.71)
+Best: +175.1% | Worst: -98.6%
+Win rate 4hr: 14.3% | Avg: -23.6%
+graduation: 49 calls | avg -22.9% | win rate 22.4%
+
+--- Current Settings ---
+Alerts: 165 | Filtered: 159
+Win rate 1hr: 21.8% (36W 58L)
+Avg ROI 1hr: -3.2%
+💰 Partial Exit PnL: $-39.51 | avg $-0.24/trade (raw would be $-15.78)
+Best: +478.0% | Worst: -98.7%
+Win rate 4hr: 9.7% | Avg: -12.0%
+graduation: 50 calls | avg -25.4% | win rate 30.0%
+momentum: 115 calls | avg 6.5% | win rate 18.3%
+
+--- Prime Profile ---
+Alerts: 205 | Filtered: 119
+Win rate 1hr: 20.5% (42W 74L)
+Avg ROI 1hr: -3.6%
+💰 Partial Exit PnL: $-50.33 | avg $-0.25/trade (raw would be $-21.96)
+Best: +478.0% | Worst: -98.6%
+Win rate 4hr: 9.3% | Avg: -15.9%
+graduation: 67 calls | avg -21.8% | win rate 26.9%
+momentum: 138 calls | avg 5.3% | win rate 17.4%
+
+--- Sweet Spot v2 ---
+Alerts: 91 | Filtered: 233
+Win rate 1hr: 19.8% (18W 24L)
+Avg ROI 1hr: 9.7%
+💰 Partial Exit PnL: $7.5 | avg $0.08/trade (raw would be $26.36)
+Best: +478.0% | Worst: -95.3%
+Win rate 4hr: 6.6% | Avg: -16.6%
+momentum: 91 calls | avg 9.7% | win rate 19.8%
+
+--- Smart Money Only ---
+Alerts: 312 | Filtered: 12
+Win rate 1hr: 18.9% (59W 98L)
+Avg ROI 1hr: -2.8%
+💰 Partial Exit PnL: $-56.44 | avg $-0.18/trade (raw would be $-25.9)
+Best: +478.0% | Worst: -98.7%
+Win rate 4hr: 9.9% | Avg: -9.4%
+graduation: 87 calls | avg -17.0% | win rate 25.3%
+momentum: 225 calls | avg 2.7% | win rate 16.4%
+
+--- Momentum Only ---
+Alerts: 148 | Filtered: 176
+Win rate 1hr: 16.2% (24W 36L)
+Avg ROI 1hr: 3.4%
+💰 Partial Exit PnL: $-3.33 | avg $-0.02/trade (raw would be $15.28)
+Best: +478.0% | Worst: -98.7%
+Win rate 4hr: 6.1% | Avg: -9.8%
+momentum: 148 calls | avg 3.4% | win rate 16.2%
+
+========================================
+BEST CONFIG: Graduation Only
+Win rate: 31.0%
+Avg ROI: -20.9%
+========================================
+
+COMPOUNDING SIMULATION (Graduation Only)
+Starting: $100
+Ending: $80.97
+Total return: -19.0%
+Peak capital: $101.16
+Max drawdown: 20.6%
+Total trades: 13
